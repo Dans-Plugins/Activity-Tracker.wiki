@@ -1,1 +1,20 @@
-(coming soon)
+# Activity Tracker Wiki
+## Useful Links For Server Owners and Players
+- [What is Activity Tracker?](https://github.com/dmccoystephenson/Activity-Tracker/wiki/What-is-this%3F)
+- [User Guide](https://github.com/dmccoystephenson/Activity-Tracker/wiki/Guide)  (coming soon)
+- [List of Commands](https://github.com/dmccoystephenson/Activity-Tracker/wiki/Commands)
+- [FAQ](https://github.com/dmccoystephenson/Activity-Tracker/wiki/FAQ) (coming soon)
+- [Major Version Changes](https://github.com/dmccoystephenson/Activity-Tracker/wiki/Major-Version-Changes) (coming soon)
+- [Releases](https://github.com/dmccoystephenson/Activity-Tracker/releases)
+
+## Project Planning
+- [Notes for Developers](https://github.com/dmccoystephenson/Activity-Tracker/wiki/Developer-Notes) (coming soon)
+- [Known Bugs](https://github.com/dmccoystephenson/Activity-Tracker/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
+- [Planned Features](https://github.com/dmccoystephenson/Activity-Tracker/issues?q=is%3Aopen+is%3Aissue+label%3AEpic)
+- [Planned Improvements](https://github.com/dmccoystephenson/Activity-Tracker/issues?q=is%3Aopen+is%3Aissue+label%3Aimprovement)
+
+## Experiencing a bug?
+Please fill out a bug report [here](https://github.com/dmccoystephenson/Activity-Tracker/issues?q=is%3Aissue+is%3Aopen+label%3Abug).
+
+## bStats
+You can view the bStats page for this plugin [here](https://bstats.org/plugin/bukkit/Activity%20Tracker/12983).
